@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">MUH1 BAHAGIA</string>
+    <string name="school_name">SMP Muhammadiyah 1 Kota Cirebon</string>
+    <string name="school_majelis">Majelis Pendidikan Dasar dan Menengah</string>
+    <string name="school_website">muhammadiyah.ciko.or.id</string>
+    <string name="school_social">@smpmkotacirebon</string>
+    <string name="school_principal">Ikhwan Maulana, S.Pd</string>
+    <string name="school_accreditation">Terakreditasi B</string>
+    <string name="file_provider_desc">Penyedia berkas PDF dan bukti izin</string>
+    <string name="prayer_channel_name">Pengingat Waktu Sholat</string>
+    <string name="prayer_channel_desc">Notifikasi waktu sholat fardhu untuk Kota Cirebon</string>
+</resources>

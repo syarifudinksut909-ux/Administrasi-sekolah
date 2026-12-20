@@ -1,0 +1,6 @@
+{
+  "name": "MUH1 BAHAGIA",
+  "description": "Aplikasi Manajemen, Absensi, Ibadah, Kesiswaan & Laporan PDF SMP Muhammadiyah 1 Kota Cirebon",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
